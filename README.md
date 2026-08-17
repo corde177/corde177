@@ -1,6 +1,6 @@
 # Hello, I'm Cordeiro Luis! 👋
 
-### **Odoo Developer & Front-End Developer**
+### **Odoo Developer | Python & PostgreSQL | Automatizando processos empresariais com Odoo**
 >Transformo processos de negócios complexos em módulos funcionais e escaláveis dentro do ecossistema **Odoo**. Minha abordagem combina rigor técnico em Python com uma visão analítica sobre ERP para entregar eficiência operacional.
 
 ---
